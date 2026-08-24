@@ -14,36 +14,32 @@
 </head>
 <body>
   <h1>PouchDown Privacy Policy</h1>
-  <p class="muted"><strong>Effective date:</strong> August 17, 2026</p>
-  <p>PouchDown is an Android pouch logging and taper-planning app. It helps you record your own pouch use, estimate cost and nicotine totals from your entries, and set local reminder preferences. PouchDown is not a medical product and does not provide diagnosis, treatment, or clinical advice.</p>
+  <p class="muted"><strong>Effective date:</strong> August 23, 2026</p>
+  <p>PouchDown is an Android pouch logging and taper-planning app. It helps you record your own pouch use, estimate cost and nicotine totals from your entries, and choose local reminder hours. PouchDown is not a medical device and does not diagnose, treat, cure, or prevent any condition. Consult a qualified healthcare professional for medical advice.</p>
 
   <h2>Information stored on your device</h2>
-  <p>The current closed-beta build stores the following in Android app storage on your device:</p>
+  <p>The current closed-beta build stores the following in Android app storage on your phone:</p>
   <ul>
-    <li>Email address and display name for the local app account flow.</li>
-    <li>A PBKDF2-SHA256 password verifier. PouchDown does not store the raw password for newly created accounts.</li>
     <li>Pouch setup values you enter: brand, optional flavor, strength, pouches per can, and cost per can.</li>
     <li>Pouch log timestamps and nicotine strength values created in the app or Android home-screen widget.</li>
-    <li>Your target, notification settings, theme preference, and local signed-in state. Android cloud backup and device-transfer extraction are disabled for PouchDown app data.</li>
+    <li>Your daily target, reminder start and quiet hours, theme preference, and setup-complete state.</li>
   </ul>
+  <p>PouchDown does not require an account in this build. Android cloud backup and device-transfer extraction are disabled for PouchDown app data.</p>
 
   <h2>Information sent off your device</h2>
-  <p>The current closed-beta build has no hosted PouchDown backend and does not upload your logs, pouch setup, target, or notification preferences to PouchDown servers. Google sign-in and Google Play Billing SDKs are not included in this build.</p>
+  <p>The current closed-beta build has no hosted PouchDown backend and does not upload your logs, pouch setup, target, or reminder settings to PouchDown servers. Google sign-in and Google Play Billing SDKs are not included in this build.</p>
 
   <h2>Notifications and widgets</h2>
-  <p>PouchDown notifications are off until you enable the daily progress update in Profile. The update reads the current on-device logs and saved plan when delivered. Android asks for notification permission only after you enable it. Turning it off or signing out cancels PouchDown's local notification schedules.</p>
-  <p>The Android home-screen widgets read and write the same local app state as the in-app logger only while your local account is signed in and setup is complete. After sign-out or local-data deletion, widgets stop logging and show an Open PouchDown state without exposing or recreating pouch data.</p>
+  <p>After setup, PouchDown asks for Android notification permission and schedules local reminders at varied times inside the waking hours you select. Each reminder reads current on-device logs and the saved plan when delivered. Denying or disabling Android notification permission prevents delivery; Profile shows the blocked state and links to Android notification settings.</p>
+  <p>The Android home-screen widgets read and write the same local logs after setup. The Flutter app reloads native widget changes before editing logs. After local data is cleared, widgets stop logging and open PouchDown setup instead of recreating data.</p>
 
   <h2>Deleting your data</h2>
-  <p>In Profile, <strong>Clear local data</strong> deletes the local account, pouch setup, plan, logs, and notification preferences stored by PouchDown on that device and cancels PouchDown reminders. You can also remove local data by clearing the app's Android storage or uninstalling PouchDown. There is no cloud account to delete in this build.</p>
+  <p>In Profile, <strong>Clear local data</strong> deletes the pouch setup, plan, logs, reminder hours, theme, and setup state stored on that phone and cancels PouchDown reminders. You can also remove local data by clearing Android app storage or uninstalling PouchDown. No cloud account exists in this build.</p>
 
   <h2>Health notice</h2>
-  <p>PouchDown is for personal tracking and planning. It is not intended to diagnose, treat, cure, prevent, or manage any disease or medical condition. Contact a qualified professional for medical questions or urgent health concerns.</p>
+  <p>PouchDown is for personal tracking and planning. It is not a substitute for professional medical advice, diagnosis, or treatment.</p>
 
-  <h2>Changes</h2>
-  <p>This policy will be updated before features that send data off-device, use cloud accounts, enable Google sign-in, or process subscriptions are released.</p>
-
-  <h2>Contact</h2>
-  <p>Privacy questions can be submitted through the repository owner at <a href="https://github.com/UCjcook">github.com/UCjcook</a>.</p>
+  <h2>Changes and support</h2>
+  <p>This policy will be updated before features that send data off-device, use cloud accounts, or process subscriptions are released. Privacy questions and beta problems can be submitted through <a href="https://github.com/UCjcook/pouchdown/issues/new">PouchDown's issue form</a>.</p>
 </body>
 </html>
