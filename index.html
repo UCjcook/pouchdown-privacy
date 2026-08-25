@@ -14,32 +14,40 @@
 </head>
 <body>
   <h1>PouchDown Privacy Policy</h1>
-  <p class="muted"><strong>Effective date:</strong> August 23, 2026</p>
-  <p>PouchDown is an Android pouch logging and taper-planning app. It helps you record your own pouch use, estimate cost and nicotine totals from your entries, and choose local reminder hours. PouchDown is not a medical device and does not diagnose, treat, cure, or prevent any condition. Consult a qualified healthcare professional for medical advice.</p>
+  <p class="muted"><strong>Effective date:</strong> August 24, 2026</p>
+  <p>PouchDown is an Android nicotine-pouch logging and taper-planning app. It helps users record pouch use, estimate nicotine and cost totals, learn a baseline from tracked days, and set a personal target. PouchDown is not a medical device and does not diagnose, treat, cure, or prevent any condition. Contact a qualified healthcare professional for medical advice.</p>
 
   <h2>Information stored on your device</h2>
-  <p>The current closed-beta build stores the following in Android app storage on your phone:</p>
+  <p>PouchDown stores the following in Android app storage on your phone:</p>
   <ul>
     <li>Pouch setup values you enter: brand, optional flavor, strength, pouches per can, and cost per can.</li>
-    <li>Pouch log timestamps and nicotine strength values created in the app or Android home-screen widget.</li>
-    <li>Your daily target, reminder start and quiet hours, theme preference, and setup-complete state.</li>
+    <li>Pouch log timestamps and nicotine-strength values created in the app or Android home-screen widget.</li>
+    <li>Your tracking start date and the dates that contain real tracking data, allowing PouchDown to distinguish a tracked zero-pouch day from a date with no data.</li>
+    <li>Your daily target, reminder hours, theme, setup state, and a local indication of the most recently confirmed Google Play entitlement.</li>
   </ul>
-  <p>PouchDown does not require an account in this build. Android cloud backup and device-transfer extraction are disabled for PouchDown app data.</p>
+  <p>PouchDown does not require a cloud account. Android backup and device-to-device transfer are disabled for PouchDown app data.</p>
+
+  <h2>Google Play Billing</h2>
+  <p>PouchDown uses Google Play Billing for its subscription. The user must explicitly tap <strong>Start 3-Day Free Trial</strong> and complete Google Play's purchase sheet; the trial does not start automatically. After the 3-day trial, the subscription renews at $7.99 per month unless canceled. It can be canceled anytime through Google Play.</p>
+  <p>Google Play processes the purchase, payment method, trial eligibility, renewal, cancellation, and subscription status. PouchDown receives product and purchase-status information needed to grant or remove app access. PouchDown does not receive or store full payment-card details. Google's handling of billing data is governed by Google's privacy policy and Google Play terms.</p>
+  <p><strong>Clearing PouchDown data or uninstalling the app does not cancel a Google Play subscription.</strong> Users must cancel through Google Play. An active purchase can be restored/rechecked after reinstalling.</p>
 
   <h2>Information sent off your device</h2>
-  <p>The current closed-beta build has no hosted PouchDown backend and does not upload your logs, pouch setup, target, or reminder settings to PouchDown servers. Google sign-in and Google Play Billing SDKs are not included in this build.</p>
+  <p>PouchDown has no hosted PouchDown backend and does not upload pouch logs, pouch setup, targets, or reminder settings to PouchDown servers.</p>
+  <p>The app connects to Google Play to load subscription details, start a purchase chosen by the user, complete the purchase, and restore/recheck subscription status. PouchDown does not include Google sign-in or advertising SDKs. The public privacy and support pages open only when selected by the user.</p>
 
   <h2>Notifications and widgets</h2>
-  <p>After setup, PouchDown asks for Android notification permission and schedules local reminders at varied times inside the waking hours you select. Each reminder reads current on-device logs and the saved plan when delivered. Denying or disabling Android notification permission prevents delivery; Profile shows the blocked state and links to Android notification settings.</p>
-  <p>The Android home-screen widgets read and write the same local logs after setup. The Flutter app reloads native widget changes before editing logs. After local data is cleared, widgets stop logging and open PouchDown setup instead of recreating data.</p>
+  <p>After Google Play confirms access, PouchDown asks for Android notification permission and schedules varied local reminders inside the waking hours selected by the user. Each reminder reads current on-device logs and the saved target when delivered. Android permission denial prevents delivery.</p>
+  <p>The home-screen widgets use the same local app state. Widget logging is available only after setup and confirmed subscription access. If access is unavailable, the widget opens PouchDown to recheck instead of writing a log.</p>
 
   <h2>Deleting your data</h2>
-  <p>In Profile, <strong>Clear local data</strong> deletes the pouch setup, plan, logs, reminder hours, theme, and setup state stored on that phone and cancels PouchDown reminders. You can also remove local data by clearing Android app storage or uninstalling PouchDown. No cloud account exists in this build.</p>
+  <p><strong>Profile → Clear local data</strong> deletes the pouch setup, logs, tracked-day history, target, reminder hours, theme, setup state, and local entitlement state from that phone and cancels local reminders. Android clear-storage or uninstall also removes local app data. PouchDown has no cloud account to delete.</p>
+  <p>Local deletion does not cancel the Google Play subscription. Subscription cancellation is handled in Google Play.</p>
 
-  <h2>Health notice</h2>
-  <p>PouchDown is for personal tracking and planning. It is not a substitute for professional medical advice, diagnosis, or treatment.</p>
+  <h2>Children and health notice</h2>
+  <p>PouchDown is intended for adults and is not designed for children. It is for personal tracking and planning and is not a substitute for professional medical advice, diagnosis, or treatment.</p>
 
   <h2>Changes and support</h2>
-  <p>This policy will be updated before features that send data off-device, use cloud accounts, or process subscriptions are released. Privacy questions and beta problems can be submitted through <a href="https://github.com/UCjcook/pouchdown-support/issues/new">PouchDown's public issue form</a>.</p>
+  <p>Material privacy changes will be reflected on this page. Questions and problems can be submitted through <a href="https://github.com/UCjcook/pouchdown-support/issues/new">PouchDown's public issue form</a>.</p>
 </body>
 </html>
